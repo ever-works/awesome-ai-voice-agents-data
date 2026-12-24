@@ -1,0 +1,11 @@
+name: "MartLLM"
+description: "Marketplace API across 42 speech models from Cartesia, ElevenLabs, MiniMax and others, where sellers compete on price and each recording is quoted before it runs. Speech sits beside image, video and music models on one key. Paid only."
+source_url: "https://martllm.com/llm-api-pricing"
+category: "Speech Providers (STT/TTS)"
+tags:
+  - "api"
+  - "tts"
+  - "voice-cloning"
+icon_url: "https://icons.duckduckgo.com/ip3/martllm.com.ico"
+markdown: "## Pricing\n\nPaid. $5 minimum top-up, no free tier. Each recording is quoted first and a failed call bills $0.\n\n## Links\n\n- Website: <https://martllm.com/>\n- Pricing: <https://martllm.com/llm-api-pricing>\n"
+updated_at: "2026-12-24 08:30"
